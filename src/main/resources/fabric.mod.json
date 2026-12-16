@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "infernal-checker",
+  "version": "${version}",
+  "name": "Infernal Kuudra Checker",
+  "description": "Checks Infernal Kuudra completions via /inf <playername> and auto-checks players joining your party.",
+  "authors": [
+    "Syncro via Gemini"
+  ],
+  "license": "MIT",
+  "icon": "assets/infernal-checker/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.infchecker.InfernalCheckerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
