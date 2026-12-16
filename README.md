@@ -6,7 +6,7 @@ A lightweight client-side Fabric mod for **Hypixel SkyBlock** (Minecraft 26.2) t
 
 ## Features
 
-* **Kuudra Party Finder Tooltips:** Hovering over any **Infernal Tier** listing in Party Finder displays each member's Infernal Kuudra run count directly next to their name (`PlayerName (0) [1,234 Runs]`). Lower-tier listings (Basic, Hot, Burning, Fiery) are ignored to avoid unnecessary API calls.
+* **Kuudra Party Finder Tooltips:** Hovering over any **Infernal Tier** listing in Party Finder displays each member's Infernal Kuudra run count directly next to their name (`PlayerName (60) [1,234 Runs]`). Lower-tier listings (Basic, Hot, Burning, Fiery) are ignored to avoid unnecessary API calls.
 * **Automatic Party Join Lookups:** Automatically checks and prints the Infernal Kuudra completions of players who join your party via standard invites or Party Finder.
 * **Manual Player Lookup (`/inf <player>`):** Quickly check any player's Infernal Kuudra completion count in chat, complete with lobby/party tab-autocomplete.
 * **20-Minute Memory Cache & Lobby UUID Bypass:** Caches resolved UUIDs for the entire session (skipping Mojang API calls completely when the player is in your lobby/party) and caches run counts for **20 minutes** so repeat hovers or checks are instantaneous.
@@ -20,7 +20,7 @@ A lightweight client-side Fabric mod for **Hypixel SkyBlock** (Minecraft 26.2) t
 * **Minecraft:** `26.2`
 * **Mod Loader:** [Fabric Loader](https://fabricmc.net) (`0.20.1+`)
 * **Dependency:** [Fabric API](https://modrinth.com) (`0.161.0+26.2`)
-* **Hypixel API Key:** A personal API key from the [Hypixel Developer Portal](https://hypixel.net)
+* **Hypixel API Key:** A personal API key from the [Hypixel Developer Portal](https://developer.hypixel.net/dashboard)
 
 ---
 
@@ -52,7 +52,7 @@ A lightweight client-side Fabric mod for **Hypixel SkyBlock** (Minecraft 26.2) t
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/SyncroPedro/InfernalChecker.git
    cd InfernalChecker
    ```
 2. Build the mod using Gradle (requires **Java 25**):
